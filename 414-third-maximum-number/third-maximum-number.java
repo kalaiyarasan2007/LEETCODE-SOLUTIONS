@@ -43,9 +43,9 @@ class Solution {
     // handle by the index values ; 
 
       
-        long first=(long)Integer.MIN_VALUE-1;
-        long second=(long)Integer.MIN_VALUE-1;
-        long third=(long)Integer.MIN_VALUE-1;
+        long first=Long.MIN_VALUE;
+        long second=Long.MIN_VALUE;
+        long third=Long.MIN_VALUE;
        // boolean flag = false;
 
         for(int i=0;i<nums.length;i++){
@@ -68,7 +68,7 @@ class Solution {
             }
         }
 
-         if(third == (long)Integer.MIN_VALUE-1) return (int)first;
+         if(third == Long.MIN_VALUE) return (int)first;
          return (int)third;
 
     }
