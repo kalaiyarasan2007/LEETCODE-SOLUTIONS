@@ -30,16 +30,31 @@
 // }
 
 
-class Solution {
-     public boolean containsDuplicate(int[] nums) {
-        HashSet<Integer> result=new HashSet<>();
+// class Solution {
+//      public boolean containsDuplicate(int[] nums) {
+//         HashSet<Integer> result=new HashSet<>();
 
-        for(int i=0;i<nums.length;i++){
-            if(result.contains(nums[i])){
-                return true;
+//         for(int i=0;i<nums.length;i++){
+//             if(result.contains(nums[i])){
+//                 return true;
+//             }
+//             result.add(nums[i]);
+//         }
+//         return false;
+//      }
+// }
+
+class Solution {
+      public boolean containsDuplicate(int[] nums) {
+          HashSet<Integer> result=new HashSet<>();
+          for(int num:nums){
+             if(result.contains(num)){
+                 return true;
             }
-            result.add(nums[i]);
-        }
+            result.add(num);
+       }
         return false;
-     }
+     }    
+
+      
 }
