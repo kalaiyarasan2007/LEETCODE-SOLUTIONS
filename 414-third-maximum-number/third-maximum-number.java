@@ -63,7 +63,7 @@ class Solution {
                // flag = true;
             }
             else if(nums[i]>=third && nums[i]!=second && nums[i]!=first){
-                third =(long)nums[i];
+                third =(long) nums[i];
                // flag = true;
             }
         }
