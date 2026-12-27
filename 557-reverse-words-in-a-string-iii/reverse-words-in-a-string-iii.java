@@ -13,6 +13,6 @@ class Solution {
              }
              ans.append(sb);
         }
-        return ans.toString().trim();
+        return ans.toString();
     }
 }
